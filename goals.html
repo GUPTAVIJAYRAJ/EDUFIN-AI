@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goals - EDUFIN AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <h1>EDUFIN AI</h1>
+                <p>Smart Student Money Management</p>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-btn"><i class="fas fa-home"></i> Home</a>
+                <a href="dashboard.html" class="nav-btn"><i class="fas fa-chart-pie"></i> Dashboard</a>
+                <a href="expenses.html" class="nav-btn"><i class="fas fa-credit-card"></i> Expenses</a>
+                <a href="budget.html" class="nav-btn"><i class="fas fa-calculator"></i> Budget</a>
+                <a href="goals.html" class="nav-btn active"><i class="fas fa-bullseye"></i> Goals</a>
+                <a href="ai-insights.html" class="nav-btn"><i class="fas fa-lightbulb"></i> AI Insights</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="goals-page">
+            <h2>Financial Goals</h2>
+            
+            <div class="goal-form">
+                <h3>Create New Goal</h3>
+                <p style="color: #A0A0A0; margin-bottom: 15px;">Set savings targets and track your progress</p>
+                <div class="form-group">
+                    <input type="text" id="goalName" placeholder="Goal Name (e.g., Laptop, Trip, Emergency Fund)">
+                    <input type="number" id="goalAmount" placeholder="Target Amount (₹)" min="0" step="0.01">
+                    <input type="date" id="goalDeadline">
+                    <button onclick="addGoal()" class="btn btn-primary">Create Goal</button>
+                </div>
+            </div>
+
+            <div class="quick-goals">
+                <h3>Quick Goal Templates</h3>
+                <p style="color: #A0A0A0; margin-bottom: 15px;">Choose from popular savings goals</p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px;">
+                    <button onclick="quickGoal('Laptop', 50000)" class="quick-goal-btn">💻 Laptop</button>
+                    <button onclick="quickGoal('Trip', 30000)" class="quick-goal-btn">✈️ Trip</button>
+                    <button onclick="quickGoal('Emergency Fund', 20000)" class="quick-goal-btn">🆘 Emergency Fund</button>
+                    <button onclick="quickGoal('Books & Course', 10000)" class="quick-goal-btn">📚 Books & Course</button>
+                    <button onclick="quickGoal('Gadgets', 15000)" class="quick-goal-btn">🎧 Gadgets</button>
+                    <button onclick="quickGoal('Charity Donation', 5000)" class="quick-goal-btn">❤️ Charity</button>
+                </div>
+            </div>
+
+            <div class="goals-container" id="goalsList">
+                <p style="color: #A0A0A0; text-align: center; padding: 40px;">No goals created yet. Start by creating your first goal above!</p>
+            </div>
+
+            <div class="goals-statistics">
+                <h3>Goals Overview</h3>
+                <div class="stats-summary">
+                    <div class="summary-item">
+                        <label>Active Goals:</label>
+                        <p id="activeGoalsCount">0</p>
+                    </div>
+                    <div class="summary-item">
+                        <label>Total Target Amount:</label>
+                        <p id="totalGoalAmount">₹0</p>
+                    </div>
+                    <div class="summary-item">
+                        <label>Total Saved:</label>
+                        <p id="totalSavedAmount">₹0</p>
+                    </div>
+                    <div class="summary-item">
+                        <label>Overall Progress:</label>
+                        <p id="overallProgress">0%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 EDUFIN AI - Your Personal Financial Assistant for Students</p>
+    </footer>
+
+    <script src="shared.js"></script>
+    <script src="goals.js"></script>
+</body>
+</html>

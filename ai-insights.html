@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Insights - EDUFIN AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <h1>EDUFIN AI</h1>
+                <p>Smart Student Money Management</p>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-btn"><i class="fas fa-home"></i> Home</a>
+                <a href="dashboard.html" class="nav-btn"><i class="fas fa-chart-pie"></i> Dashboard</a>
+                <a href="expenses.html" class="nav-btn"><i class="fas fa-credit-card"></i> Expenses</a>
+                <a href="budget.html" class="nav-btn"><i class="fas fa-calculator"></i> Budget</a>
+                <a href="goals.html" class="nav-btn"><i class="fas fa-bullseye"></i> Goals</a>
+                <a href="ai-insights.html" class="nav-btn active"><i class="fas fa-lightbulb"></i> AI Insights</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="insights-page">
+            <h2>AI-Powered Financial Insights</h2>
+            <p style="color: #A0A0A0; margin-bottom: 30px;">Get personalized recommendations to improve your financial health</p>
+            
+            <div class="insights-container">
+                <div class="insight-card" id="aiRecommendations">
+                    <h3><i class="fas fa-robot"></i> AI Recommendations</h3>
+                    <p class="loading">Analyzing your spending patterns...</p>
+                </div>
+                
+                <div class="insight-card" id="spendingAnalysis">
+                    <h3><i class="fas fa-chart-bar"></i> Spending Analysis</h3>
+                    <p class="loading">Computing analysis...</p>
+                </div>
+
+                <div class="insight-card" id="savingsTips">
+                    <h3><i class="fas fa-piggy-bank"></i> Smart Savings Tips</h3>
+                    <p class="loading">Generating personalized tips...</p>
+                </div>
+
+                <div class="insight-card" id="warningAlerts">
+                    <h3><i class="fas fa-exclamation-triangle"></i> Budget Alerts</h3>
+                    <p class="loading">Monitoring budget status...</p>
+                </div>
+
+                <div class="insight-card" id="categoryInsights">
+                    <h3><i class="fas fa-list"></i> Category Deep Dive</h3>
+                    <p class="loading">Analyzing categories...</p>
+                </div>
+
+                <div class="insight-card" id="goalRecommendations">
+                    <h3><i class="fas fa-target"></i> Goal Recommendations</h3>
+                    <p class="loading">Suggesting goals...</p>
+                </div>
+            </div>
+
+            <div class="insight-actions">
+                <h3>More Actions</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px;">
+                    <button onclick="generateInsights()" class="btn btn-primary">Refresh Insights</button>
+                    <button onclick="exportReport()" class="btn btn-primary">Export Report</button>
+                    <a href="dashboard.html" class="btn btn-primary" style="text-align: center; text-decoration: none;">Back to Dashboard</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 EDUFIN AI - Your Personal Financial Assistant for Students</p>
+    </footer>
+
+    <script src="shared.js"></script>
+    <script src="ai-insights.js"></script>
+</body>
+</html>

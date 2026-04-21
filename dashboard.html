@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - EDUFIN AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <h1>EDUFIN AI</h1>
+                <p>Smart Student Money Management</p>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-btn"><i class="fas fa-home"></i> Home</a>
+                <a href="dashboard.html" class="nav-btn active"><i class="fas fa-chart-pie"></i> Dashboard</a>
+                <a href="expenses.html" class="nav-btn"><i class="fas fa-credit-card"></i> Expenses</a>
+                <a href="budget.html" class="nav-btn"><i class="fas fa-calculator"></i> Budget</a>
+                <a href="goals.html" class="nav-btn"><i class="fas fa-bullseye"></i> Goals</a>
+                <a href="ai-insights.html" class="nav-btn"><i class="fas fa-lightbulb"></i> AI Insights</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="dashboard-page">
+            <h2>Dashboard Overview</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Balance</h3>
+                    <p class="stat-value" id="totalBalance">₹0</p>
+                    <p class="stat-subtext">Available Funds</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Monthly Income</h3>
+                    <p class="stat-value income" id="totalIncome">₹0</p>
+                    <p class="stat-subtext">From all sources</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Monthly Expenses</h3>
+                    <p class="stat-value expense" id="totalExpenses">₹0</p>
+                    <p class="stat-subtext">Spent this month</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Savings Rate</h3>
+                    <p class="stat-value" id="savingsRate">0%</p>
+                    <p class="stat-subtext">Of monthly income</p>
+                </div>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-container">
+                    <h3>Expense Distribution</h3>
+                    <canvas id="expenseChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <h3>Income vs Expenses</h3>
+                    <canvas id="incomeExpenseChart"></canvas>
+                </div>
+            </div>
+
+            <div class="quick-stats">
+                <h3>Quick Statistics</h3>
+                <div class="stats-summary">
+                    <div class="stat-item">
+                        <label>Average Daily Expense:</label>
+                        <p id="avgDailyExpense">₹0</p>
+                    </div>
+                    <div class="stat-item">
+                        <label>Highest Spending Category:</label>
+                        <p id="topCategory">N/A</p>
+                    </div>
+                    <div class="stat-item">
+                        <label>Days Left in Month:</label>
+                        <p id="daysLeft">--</p>
+                    </div>
+                    <div class="stat-item">
+                        <label>Budget Health:</label>
+                        <p id="budgetHealth">Good</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 EDUFIN AI - Your Personal Financial Assistant for Students</p>
+    </footer>
+
+    <script src="shared.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget - EDUFIN AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <h1>EDUFIN AI</h1>
+                <p>Smart Student Money Management</p>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-btn"><i class="fas fa-home"></i> Home</a>
+                <a href="dashboard.html" class="nav-btn"><i class="fas fa-chart-pie"></i> Dashboard</a>
+                <a href="expenses.html" class="nav-btn"><i class="fas fa-credit-card"></i> Expenses</a>
+                <a href="budget.html" class="nav-btn active"><i class="fas fa-calculator"></i> Budget</a>
+                <a href="goals.html" class="nav-btn"><i class="fas fa-bullseye"></i> Goals</a>
+                <a href="ai-insights.html" class="nav-btn"><i class="fas fa-lightbulb"></i> AI Insights</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="budget-page">
+            <h2>Budget Planner</h2>
+            
+            <div class="budget-setup">
+                <h3>Set Monthly Income</h3>
+                <p style="color: #A0A0A0; margin-bottom: 15px;">Enter your total monthly income from all sources</p>
+                <div class="form-group">
+                    <input type="number" id="monthlyIncome" placeholder="Monthly Income (₹)" min="0" step="0.01" required>
+                    <button onclick="setMonthlyIncome()" class="btn btn-primary">Set Income</button>
+                </div>
+                <p id="currentIncome" style="color: #6AB187; margin-top: 10px;"></p>
+            </div>
+
+            <div class="budget-chart-section">
+                <h3>Budget Distribution</h3>
+                <canvas id="budgetChart"></canvas>
+            </div>
+
+            <div class="budget-categories">
+                <h3>Budget Categories</h3>
+                <div id="budgetList"></div>
+            </div>
+
+            <div class="category-form">
+                <h3>Add Budget Category</h3>
+                <p style="color: #A0A0A0; margin-bottom: 15px;">Create custom budget categories for your spending</p>
+                <div class="form-group">
+                    <input type="text" id="budgetCategory" placeholder="Category Name (e.g., Food, Transport)">
+                    <input type="number" id="budgetAmount" placeholder="Budget Amount (₹)" min="0" step="0.01">
+                    <button onclick="addBudgetCategory()" class="btn btn-primary">Add Category</button>
+                </div>
+            </div>
+
+            <div class="preset-budgets">
+                <h3>Suggested Budget Templates</h3>
+                <p style="color: #A0A0A0; margin-bottom: 15px;">Quick setup using popular budget allocations</p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+                    <button onclick="loadTemplate('standard')" class="btn btn-primary">Standard (50/30/20)</button>
+                    <button onclick="loadTemplate('aggressive')" class="btn btn-primary">Aggressive Savings</button>
+                    <button onclick="loadTemplate('student')" class="btn btn-primary">Student Friendly</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 EDUFIN AI - Your Personal Financial Assistant for Students</p>
+    </footer>
+
+    <script src="shared.js"></script>
+    <script src="budget.js"></script>
+</body>
+</html>
